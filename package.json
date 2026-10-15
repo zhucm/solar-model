@@ -1,0 +1,13 @@
+{
+  "name": "solar-model",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "test": "node --test"
+  },
+  "dependencies": { "three": "^0.180.0" },
+  "devDependencies": { "vite": "^6.1.0" }
+}

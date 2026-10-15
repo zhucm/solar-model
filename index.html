@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>人字坡阳光棚 · 阶段5</title>
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body>
+    <div id="app">
+      <aside class="sidebar">
+        <div class="brand"><span class="brand-mark">∧</span> SOLAR MODEL <span class="version">Ⅲ</span></div>
+        <p class="eyebrow" id="stage-eyebrow">施工阶段预览 / 05</p>
+        <h1 id="stage-title">组件</h1>
+        <p class="intro">南北双坡 5° · 3 + 3 排 × 18 列<br />组件阵列 108 块 · 中风压Ⅲ类</p>
+        <ol class="stages">
+          <li class="completed" data-stage-row="1"><button data-stage="1"><span>01</span><svg class="stage-icon" viewBox="0 0 32 32" aria-hidden="true"><path d="M13 4h6v20h-6zM6 24h20v4H6zM9 24l4-6m6 0 4 6"/></svg><div>立柱及柱脚<small>已确认 · 可切换查看</small></div></button></li>
+          <li class="completed" data-stage-row="2"><button data-stage="2"><span>02</span><svg class="stage-icon" viewBox="0 0 32 32" aria-hidden="true"><path d="M3 14 16 5l13 9M7 12v15m18-15v15M7 23l6-12m12 12-6-12"/></svg><div>斜梁及支撑<small>已确认 · 可切换查看</small></div></button></li>
+          <li class="completed" data-stage-row="3"><button data-stage="3"><span>03</span><svg class="stage-icon" viewBox="0 0 32 32" aria-hidden="true"><path d="M5 6h22v4H5zM5 14h22v4H5zM5 22h22v4H5z"/></svg><div>檩条<small>已确认 · 可切换查看</small></div></button></li>
+          <li class="completed" data-stage-row="4"><button data-stage="4"><span>04</span><svg class="stage-icon" viewBox="0 0 32 32" aria-hidden="true"><path d="M3 8h5v18h16V8h5M16 4c0 0-4 5-4 8a4 4 0 0 0 8 0c0-3-4-8-4-8z"/></svg><div>水槽及天沟<small>已确认 · 可切换查看</small></div></button></li>
+          <li class="active" data-stage-row="5"><button data-stage="5"><span>05</span><svg class="stage-icon" viewBox="0 0 32 32" aria-hidden="true"><path d="M6 4h20v24H6zM13 4v24m7-24v24M6 12h20M6 20h20"/></svg><div>组件<small>已确认 · 可切换查看</small></div></button></li>
+        </ol>
+        <section class="metrics"><h2 id="counts-title">累计构件 / 阶段5</h2><div id="counts"></div></section>
+        <div class="approval" id="approval">五个阶段均已确认，当前模型完成。</div>
+      </aside>
+      <main>
+        <header>
+          <div class="header-heading"><strong>天合标准阳光棚结构示意图</strong><div><span class="status-dot"></span><span id="render-status">正在加载模型</span></div></div>
+          <div class="model-source-panel"><div class="model-source" role="group" aria-label="模型来源"><button data-source="three" aria-pressed="true">Three.js</button><button data-source="blender" aria-pressed="false">Blender</button></div><p id="model-description" aria-live="polite">Three.js：用于网页三维展示的JavaScript库。本模型支持旋转、缩放、分阶段查看和结构标注。</p></div>
+          <div class="display-controls" role="group" aria-label="辅助显示">
+            <span class="display-controls-title">辅助显示</span>
+            <label><input id="dimensions" type="checkbox" checked />所有标注</label>
+            <label><input id="shadows" type="checkbox" checked />阴影效果</label>
+            <label><input id="assembly-animation" type="checkbox" />组装动画</label>
+          </div>
+          <span class="unit">单位：毫米 · 可旋转、缩放、平移</span>
+        </header>
+        <div id="viewport">
+          <div id="model-loading" class="model-loading" role="status" aria-live="polite">
+            <div class="loading-card">
+              <strong id="loading-title">正在加载页面资源…</strong>
+              <progress id="loading-progress" max="100"></progress>
+              <span id="loading-detail">正在下载 Three.js 脚本</span>
+            </div>
+          </div>
+          <nav class="view-tools" aria-label="模型视角">
+            <button data-view="overview" class="selected">整体</button><button data-view="top">俯视</button><button data-view="south">南视</button><button data-view="west">西视双坡</button><button data-view="foot">柱脚局部</button><button data-view="ridge" id="ridge-view">屋脊局部</button><button data-view="purlin" id="purlin-view">檩条交接</button><button data-view="tube" id="tube-view">方管端面</button><button data-view="water" id="water-view">水槽交接</button><button data-view="gutter" id="gutter-view">天沟局部</button>
+            <button data-view="module" id="module-view">组件局部</button>
+          </nav>
+          <div class="orientation">北 N ↑<br /><span>东 E →</span></div>
+          <div class="selection" id="selection"><strong>点击构件查看尺寸及节点信息</strong><span>左键旋转 · 滚轮缩放 · 右键平移</span></div>
+        </div>
+        <footer><div class="footer-heading"><h2>结构与尺寸核对</h2><span id="check-status">检查中</span></div><div id="summary"></div><p class="footnote" id="stage-note">当前累计显示阶段1～5，包含108块组件；可切回阶段4查看水槽及支架。</p></footer>
+      </main>
+    </div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
