@@ -269,7 +269,7 @@ renderer.domElement.addEventListener('pointerup', event => {
 function resetSelection() {
   highlight.visible = false;
   selected = null;
-  selection.innerHTML = '<strong>点击构件查看尺寸及节点信息</strong><span>左键旋转 · 滚轮缩放 · 右键平移</span>';
+  selection.innerHTML = '<strong>点击构件查看尺寸及节点信息</strong><span class="desktop-hint">左键旋转 · 滚轮缩放 · 右键平移</span><span class="mobile-hint">单指旋转 · 双指捏合缩放 · 双指平移</span>';
 }
 
 function syncAnimationAnnotations() {

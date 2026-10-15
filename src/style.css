@@ -29,3 +29,5 @@ header{gap:16px;flex-wrap:wrap;height:auto;min-height:64px;padding-top:12px;padd
   .view-tools button{padding:4px 6px;font-size:10px;line-height:1.2}
   #viewport{height:55dvh;min-height:350px;flex:none}
 }
+.selection .mobile-hint{display:none}
+@media(max-width:600px){.selection .desktop-hint{display:none}.selection .mobile-hint{display:block}}
