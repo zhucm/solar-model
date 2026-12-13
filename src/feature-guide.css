@@ -1,9 +1,10 @@
-main > header { position: relative; padding-right: 82px; z-index: 11; }
+main > header { position: relative; padding-right: 130px; z-index: 11; }
+.home-link { position: absolute; top: 50%; right: 74px; transform: translateY(-50%); }
 .feature-guide { position: absolute; top: 50%; right: 26px; transform: translateY(-50%); width: 40px; color: #233849; }
 .guide-trigger, .guide-panel { pointer-events: auto; }
-.guide-trigger, .guide-close { display: grid; place-items: center; width: 40px; height: 40px; padding: 0; border: 1px solid #dbe4e8; border-radius: 50%; color: #237579; background: #fffffff2; cursor: pointer; }
-.guide-trigger:hover, .guide-trigger[aria-expanded='true'], .guide-close:hover { background: #e0eeed; }
-.feature-guide button:focus-visible { outline: 2px solid #39868c; outline-offset: 3px; }
+.home-link, .guide-trigger, .guide-close { display: grid; place-items: center; width: 40px; height: 40px; padding: 0; border: 1px solid #dbe4e8; border-radius: 50%; color: #237579; background: #fffffff2; cursor: pointer; }
+.home-link:hover, .guide-trigger:hover, .guide-trigger[aria-expanded='true'], .guide-close:hover { background: #e0eeed; }
+.home-link:focus-visible, .feature-guide button:focus-visible { outline: 2px solid #39868c; outline-offset: 3px; }
 .guide-panel { position: absolute; top: 50px; right: 0; display: flex; flex-direction: column; width: 400px; max-width: calc(100vw - 48px); max-height: min(720px, calc(100dvh - 200px)); padding: 22px; border: 1px solid #dce5ea; border-radius: 10px; background: #fcfefe; box-shadow: 0 16px 48px #23384926; }
 .guide-panel[hidden] { display: none; }
 .guide-heading { display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-shrink: 0; }
@@ -22,7 +23,8 @@ main > header { position: relative; padding-right: 82px; z-index: 11; }
 .feature-guide a:focus-visible { outline: 2px solid #39868c; outline-offset: 3px; }
 @media (max-width: 760px), (hover: none) and (pointer: coarse) { .guide-qr { display: none; } }
 @media (max-width: 600px) {
-  main > header { padding-right: 64px; }
+  main > header { padding-right: 112px; }
+  .home-link { right: 60px; }
   .feature-guide { right: 12px; }
   .guide-panel { top: 48px; max-width: calc(100vw - 24px); padding: 18px; max-height: min(720px, calc(100dvh - 300px)); }
 }
