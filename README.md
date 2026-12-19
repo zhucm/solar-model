@@ -1,6 +1,7 @@
 # 人字坡阳光棚建模
 
 基于指定安装规范，使用Three.js及Blender按施工顺序建立尺寸模型。两套模型全部五个阶段均已完成，并经用户确认；页面可切换模型来源、阶段与局部视角。
+<img width="1929" height="1337" alt="ScreenShot_2026-12-19_115014_282" src="https://github.com/user-attachments/assets/81ea8d23-2c57-4608-8b3e-9e9f8639b8f3" />
 
 
 ## 运行和验证
